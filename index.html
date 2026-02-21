@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweet Bliss Luxury Bakery</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Sweet Bliss Luxury Bakery 🎂</h1>
+    <nav>
+        <a href="#cakes">Cakes</a>
+        <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2 class="main-title">ROYAL CELEBRATION CAKES</h2>
+
+    <p class="tagline">
+        Luxury Design • Premium Taste • Custom Made
+    </p>
+
+    <div class="logo-container">
+        <img src="images/logo.png" alt="Sweet Bliss Logo" class="bakery-logo">
+    </div>
+</section>
+
+<section id="cakes" class="cakes">
+    <h2>Our Signature Cakes</h2>
+
+    <div class="cake-card">
+        <img src="images/cake1.jpg">
+        <h3>Chocolate Truffle</h3>
+        <select id="size1">
+            <option value="800">500g - ₹800</option>
+            <option value="1100">1kg - ₹1100</option>
+            <option value="1500">2kg - ₹1500</option>
+        </select>
+        <button onclick="addToCart('Chocolate Truffle','size1')">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+        <img src="images/cake2.jpg">
+        <h3>Red Velvet</h3>
+        <select id="size2">
+            <option value="900">500g - ₹900</option>
+            <option value="1200">1kg - ₹1200</option>
+            <option value="1600">2kg - ₹1600</option>
+        </select>
+        <button onclick="addToCart('Red Velvet','size2')">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+        <img src="images/cake3.jpg">
+        <h3>Blueberry Delight</h3>
+        <select id="size3">
+            <option value="850">500g - ₹850</option>
+            <option value="1150">1kg - ₹1150</option>
+            <option value="1550">2kg - ₹1550</option>
+        </select>
+        <button onclick="addToCart('Blueberry Delight','size3')">Add to Cart</button>
+    </div>
+</section>
+
+<section id="cart" class="cart-section">
+    <h2>Your Order</h2>
+
+    <div id="cart-items"></div>
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <h3>Delivery Details</h3>
+    <input type="text" id="customerName" placeholder="Full Name">
+    <input type="text" id="customerPhone" placeholder="Phone Number">
+    <textarea id="customerAddress" placeholder="Delivery Address"></textarea>
+
+    <button onclick="payNow()">Pay Online</button>
+    <button onclick="orderWhatsApp()">Order via WhatsApp</button>
+</section>
+
+<footer>
+    <p>© 2026 Sweet Bliss Luxury Bakery</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1a0125, #2d033b);
+    color: white;
+}
+
+header {
+    background: #12001a;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: #f8c8dc;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.main-title {
+    font-size: 44px;
+    color: #f8c8dc;
+    letter-spacing: 3px;
+}
+
+.tagline {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #ffffffcc;
+}
+
+.logo-container {
+    margin-top: 30px;
+}
+
+.bakery-logo {
+    width: 180px;
+    border-radius: 50%;
+    box-shadow: 0 0 30px rgba(248,200,220,0.6);
+    transition: transform 0.4s ease;
+}
+
+.bakery-logo:hover {
+    transform: scale(1.1);
+}
+
+.cakes {
+    padding: 50px;
+    text-align: center;
+}
+
+.cake-card {
+    background: #2d033b;
+    display: inline-block;
+    width: 260px;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(248,200,220,0.4);
+}
+
+.cake-card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+select, input, textarea {
+    margin-top: 10px;
+    padding: 10px;
+    width: 90%;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    background: #f8c8dc;
+    color: #2d033b;
+    border: none;
+    padding: 12px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+    width: 90%;
+}
+
+button:hover {
+    background: white;
+}
+
+.cart-section {
+    padding: 50px;
+    text-align: center;
+}
+
+.remove-btn {
+    background: crimson;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-left: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #12001a;
+}
